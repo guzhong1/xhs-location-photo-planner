@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pdf
+PDF逐页图片/
+参考图/
+候选图_raw/
+候选图_metadata.json
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.baiduyun.uploading.cfg
